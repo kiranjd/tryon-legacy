@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment files with secrets
+.env
+*.env.local
+
+# Logs
+logs/
+*.log
+
+# Uploads (user data)
+uploads/
+
+# Build outputs
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large mock files
+mockBase64.js
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

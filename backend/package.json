@@ -1,0 +1,26 @@
+{
+  "name": "@tryon/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "NODE_ENV=development node server.js",
+    "start": "NODE_ENV=production node server.js",
+    "build": "echo 'nothing to build for backend. Just restarting'",
+    "lint": "eslint --max-warnings=0 \"**/*.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "morgan": "^1.10.0",
+    "nanoid": "^5.0.7",
+    "better-sqlite3": "^9.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.10.0"
+  }
+}
